@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "type": "YouTube Channel",
+    "title": "장동선의 궁금한 뇌 (Curious Brain Lab)",
+    "date": "",
+    "url": "https://www.youtube.com/@CuriousBrainLab",
+    "source": "YouTube",
+    "language": "ko",
+    "summary": "장동선 박사의 공식 채널. 뇌과학·심리·AI 관련 숏폼과 강연 하이라이트.",
+    "topics": "뇌과학, 심리, AI, 자기개발",
+    "notes": "채널 정보에 문의 이메일 표시"
+  },
+  {
+    "id": 2,
+    "type": "YouTube Video",
+    "title": "[SBS Biz 인문학] ‘태초에 연결이 있었다’",
+    "date": "2024-03-30",
+    "url": "https://www.youtube.com/watch?v=Sxq5j3Eews0",
+    "source": "SBS Biz / YouTube",
+    "language": "ko",
+    "summary": "연결과 관계의 관점에서 인간·행복·일을 해석하는 인문학 강연.",
+    "topics": "연결, 행복, 인문학, 뇌과학",
+    "notes": "TV 강연"
+  },
+  {
+    "id": 3,
+    "type": "Book",
+    "title": "행복은 뇌 안에 (소개 영상)",
+    "date": "",
+    "url": "https://www.youtube.com/watch?v=KaHtzj5wXMM",
+    "source": "YouTube",
+    "language": "ko",
+    "summary": "『행복은 뇌 안에』 관련 소개 영상. 행복과 공감의 뇌과학 요지.",
+    "topics": "행복, 공감, 뇌과학",
+    "notes": ""
+  },
+  {
+    "id": 4,
+    "type": "Interview",
+    "title": "AI may surpass human intelligence by 2049 (Interview)",
+    "date": "2025-07-16",
+    "url": "https://biz.chosun.com/en/en-entertainment/2025/07/16/LAAPO5RPXVB5HICQYBIRW5QBRM/",
+    "source": "Chosun Biz (EN)",
+    "language": "en",
+    "summary": "AI가 2049년까지 인간 지능을 능가할 수 있다는 견해를 소개.",
+    "topics": "AI 미래, 자동화, 사회변화",
+    "notes": ""
+  },
+  {
+    "id": 5,
+    "type": "News",
+    "title": "전남대 여수캠퍼스 특강 공지",
+    "date": "2024-11-21",
+    "url": "https://kbreaknews.com/24063",
+    "source": "K-BreakNews",
+    "language": "ko",
+    "summary": "‘뇌과학자가 바라보는 AI시대 미래’ 지역 인문학 특강 안내.",
+    "topics": "AI시대, 진로, 강연",
+    "notes": ""
+  },
+  {
+    "id": 6,
+    "type": "Playlist",
+    "title": "궁금한 뇌 Shorts 플레이리스트",
+    "date": "",
+    "url": "https://www.youtube.com/playlist?list=PLLq2SrwOlqhJTYghPQsrINi4RpH8sRULg",
+    "source": "YouTube",
+    "language": "ko",
+    "summary": "60초 내외 숏폼 모음. 습관/집중/감정 팁을 빠르게 학습.",
+    "topics": "습관, 집중, 감정, 뇌과학",
+    "notes": ""
+  },
+  {
+    "id": 7,
+    "type": "Short",
+    "title": "마음의 구조신호에 귀 기울여 주세요",
+    "date": "",
+    "url": "https://www.youtube.com/watch?v=WpgsLg3FTrc",
+    "source": "YouTube",
+    "language": "ko",
+    "summary": "정신건강·자살예방 메시지를 전하는 짧은 영상.",
+    "topics": "멘탈헬스, MindSOS",
+    "notes": ""
+  },
+  {
+    "id": 8,
+    "type": "Org",
+    "title": "MindSOS 캠페인",
+    "date": "",
+    "url": "https://mindsos.org/",
+    "source": "MindSOS",
+    "language": "ko",
+    "summary": "정신건강 인식 개선·자살 예방 캠페인. 관련 보도/자료 제공.",
+    "topics": "정신건강, 공익",
+    "notes": ""
+  },
+  {
+    "id": 9,
+    "type": "Book",
+    "title": "AI는 세상을 어떻게 바꾸는가 (서지)",
+    "date": "",
+    "url": "https://product.kyobobook.co.kr/detail/S000000595989",
+    "source": "교보문고",
+    "language": "ko",
+    "summary": "AI의 역사와 핵심기술, 사회 변화 전망을 다루는 교양서.",
+    "topics": "AI 개론, 사회변화",
+    "notes": ""
+  },
+  {
+    "id": 10,
+    "type": "Book",
+    "title": "AI는 세상을 어떻게 바꾸는가 (Yes24)",
+    "date": "",
+    "url": "https://www.yes24.com/Product/Goods/106031192",
+    "source": "Yes24",
+    "language": "ko",
+    "summary": "동일 도서 판매/리뷰 페이지(목차·리뷰 참고).",
+    "topics": "AI 개론, 사회변화",
+    "notes": ""
+  }
+]

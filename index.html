@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jang Insights Bot — Static (Unofficial)</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net"/>
+  <script src="https://cdn.jsdelivr.net/npm/lunr/lunr.min.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, sans-serif; background:#f6f7fb; margin:0; }
+    .wrap { max-width: 1000px; margin: 24px auto; padding: 16px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .card { background: #fff; border:1px solid #e5e7eb; border-radius: 16px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .row { display:flex; gap:12px; align-items:center; }
+    .btn { padding:10px 14px; border-radius:12px; border:1px solid #e5e7eb; background:white; cursor:pointer; }
+    .btn:hover { box-shadow:0 2px 8px rgba(0,0,0,.06); }
+    .small { color:#6b7280; font-size:12px; }
+    .msg { padding:10px; border-radius:12px; background:#f4f4f5; margin:8px 0; }
+    .msg.user { background:#eef2ff; }
+    textarea, input, select { width:100%; border:1px solid #e5e7eb; border-radius:12px; padding:10px; box-sizing:border-box; }
+    .refs a { font-size:12px; display:inline-block; margin-right:8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h2>Jang Insights Bot — 비공식 요약 챗봇 (Static)</h2>
+    <div class="small">서버 없이 동작하는 <b>무료</b> 버전입니다. TTS는 브라우저 <code>speechSynthesis</code>를 사용합니다. Q&A는 공개 자료의 <b>키워드 검색 기반 추출형 요약</b>입니다.</div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>60분 강연(TTS)</h3>
+        <div class="row" style="gap:8px; margin-top:6px;">
+          <select id="section"></select>
+          <button class="btn" id="play">재생</button>
+          <button class="btn" id="pause">일시정지</button>
+          <button class="btn" id="stop">중지</button>
+          <label class="row small"><input type="checkbox" id="ttsOn" checked /> TTS 사용</label>
+        </div>
+        <textarea id="script" rows="8" style="margin-top:8px"></textarea>
+      </div>
+
+      <div class="card">
+        <h3>Q&A (검색+요약)</h3>
+        <div class="row" style="gap:8px; margin-top:6px;">
+          <input id="q" placeholder="예) 회의 전에 몰입을 되찾는 방법?" />
+          <button class="btn" id="ask">질문</button>
+        </div>
+        <div id="chat"></div>
+      </div>
+    </div>
+
+    <p class="small" style="margin-top:16px;">© GE Appliances — Internal education only. 비공식 요약, 사칭·음성클로닝 없음. 모든 답변은 참고용이며, 전문 조언이 아닙니다.</p>
+  </div>
+
+<script src="./app.js"></script>
+</body>
+</html>
